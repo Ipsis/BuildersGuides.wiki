@@ -1,10 +1,3 @@
-1. <a href="#intro">What Is Builder's Guides ?</a>
-1. <a href="#links">Download And Links</a>
-1. <a href="#blocks">The Marker</a>
-1. <a href="#mallet">The Mallet</a>
-1. <a href="#cards">Marker Cards</a>
-1. <a href="#credits">Credits</a>
-
 <a name="intro"/>
 ## What is Builder's Guides?
 Builder's Guides takes it inspiration from the OpenBlocks Building Guide block in its original 1.4.7 incarnation. Basically I wanted to make my own version, that didn't duplicate its features, but took a different twist on it. I also wanted something to help me with my inability to align blocks at a distance in Minecraft. So was born Builder's Guides.
