@@ -21,7 +21,7 @@ There are only three objects in the mod:
 The *Marker* is placed in the world and allows you to change its current type by applying a *Marker Card* to it. The current *Marker Card* can be seen inside the *Marker*.
 
 * To apply a *Marker Card* right-click with the appropriate card on an empty *Marker*.
-* To remove the current *Marker Card*, shift-right-click with the *Mallet* in **Wrench mode**.
+* To remove the current *Marker Card*, shift-right-click with the *Mallet* in **Wrench Mode**.
 * To rotate the *Marker*, right-click with the *Mallet* in **Wrench Mode**.
 
 See the specific *Marker Card* below for information on what it will do and how it can be configured.
@@ -54,20 +54,42 @@ There is only one *Marker Card* that can be crafted and that is the blank one.
 The *Marker Card* type can be cycled by shift-right-click on the ground.
 
 #### The Axis Card
+This card displays the positive and negative x,y and z axes. You can disable each one by using the *Mallet* in *Hammer Mode*.
 
 #### The Center Card
+This card will calculate the distance and center blocks between two targets on each axis. If there is only one target on the axis, then the it will use the *Marker* block itself as one of the targets.
 
 #### The Chunk Card
+This card will display the current chunk boundary and the center point of the chunk.
 
 #### The Ghost Card
+This card will display ghost blocks in different shapes depending on the current mode. It will also highlight the center blocks.
+You can change the dimensions using the *Mallet* in *Hammer Mode*.
+The modes are:
+
+**Single Mode**
+* A row or column of blocks in each configured direction.
+
+**Floor Mode**
+* A floor of blocks.
+
+**Wall Mode**
+* A wall of blocks.
+
+**Cuboid Mode**
+* A cuboid of blocks.
 
 #### The Ghost Stairs Card
+This card will display ghost stair block, which can be extended upwards, downwards and sideways. You can change extend/retract by using the *Mallet* in *Hammer Mode*.
 
 #### The Range Card
+This card will calculate the distance and center block from the *Marker* to a target in each direction. You can change the target by using the *Mallet* in *Hammer Mode*.
 
 #### The Spacing Card
+This card will displays every n'th block in each direction. You can change the value 'n' by using the *Mallet* in *Hammer Mode*.
 
 #### The World Card
+This card will display the blocks from bedrock to world height. 
 
 <a name="credits"/>
 ## Credits
