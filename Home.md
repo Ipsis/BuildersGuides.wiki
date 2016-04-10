@@ -89,7 +89,23 @@ This card will calculate the distance and center block from the *Marker* to a ta
 This card will displays every n'th block in each direction. You can change the value 'n' by using the *Mallet* in *Hammer Mode*.
 
 #### The World Card
-This card will display the blocks from bedrock to world height. 
+This card will display the blocks from bedrock to world height.
+
+#### The Shape Card
+This card will display different shapes. You can change the type of shape with the *Mallet* in *Config Mode*.
+The shapes are:
+
+**Circle**
+* A circle where you can change the radius.
+
+**Dome**
+* A dome where you can change the radius.
+
+**Sphere**
+* A sphere where you can change the radius.
+
+**Ellipse**
+* An ellipse where you can change the x and z radius.
 
 <a name="credits"/>
 ## Credits
