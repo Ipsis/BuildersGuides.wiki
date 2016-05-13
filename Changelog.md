@@ -1,4 +1,4 @@
-## 1.9-0.3.0-beta (unreleased)
+## 1.9-0.3.0-beta
 ### Fixes
 - Marker now renders in 3D in the inventory. [#9]
 
