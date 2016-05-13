@@ -1,4 +1,8 @@
-## 1.9-0.3.0-beta
+## 1.9-0.3.1-beta
+### Fixes
+- Fix dedicated server crash on startup. [#10]
+
+## 1.9-0.3.0-beta (unrelased)
 ### Fixes
 - Marker now renders in 3D in the inventory. [#9]
 
