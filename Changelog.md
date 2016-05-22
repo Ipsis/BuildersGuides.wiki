@@ -1,3 +1,7 @@
+## 1.9.4-0.1.0-beta
+### Features
+- Initial version for MC 1.9.4.
+
 ## 1.9-0.3.1-beta
 ### Fixes
 - Fix dedicated server crash on startup. [#10]
