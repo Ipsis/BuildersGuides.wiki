@@ -1,3 +1,7 @@
+## 1.9.4-0.2.0-beta
+### Fixes
+- Remove the 64 block limit on the Range Marker [#11]
+
 ## 1.9.4-0.1.0-beta
 ### Features
 - Initial version for MC 1.9.4.
