@@ -1,3 +1,7 @@
+## 1.10.2-1.0.2
+### Fixes
+- Fix crash when looking at ItemFrame while holding a marker [#13]
+
 ## 1.10.2-1.0.0
 ### Features
 - Initial version for MC 1.10.2
