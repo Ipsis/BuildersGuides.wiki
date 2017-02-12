@@ -1,6 +1,7 @@
-## 1.10.2-1.0.2
-### Fixes
-- Fix crash when looking at ItemFrame while holding a marker [#13]
+## 1.11.2-0.1.0 (alpha)
+### Features
+- First 1.11.2 release
+- Equivalent to 1.10.2-1.0.2 features
 
 ## 1.10.2-1.0.0
 ### Features
